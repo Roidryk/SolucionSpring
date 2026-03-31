@@ -10,3 +10,5 @@ Marca como predeterminado
 Click "Apply and Close"
 Maven update project 
 Project clean
+. Otro error recurrente es tener la version de Java diferente de un ordenador a otro
+
